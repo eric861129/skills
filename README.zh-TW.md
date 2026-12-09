@@ -16,6 +16,24 @@
 
 ## 安裝
 
+### Claude Code Plugin
+
+把所有 Skill 當成一個 Plugin（`chiyu-skills`）安裝。在 Claude Code 的終端機 session 裡（需要 v2.1.337 以上）：
+
+```text
+/plugin install eric861129/skills
+```
+
+在 shell 裡：
+
+```bash
+claude plugin install chiyu-skills --marketplace eric861129/skills
+```
+
+Plugin 的 Skill 會加上命名空間，呼叫時寫 `/chiyu-skills:<skill>`，例如 `/chiyu-skills:reply-with-gricean-maxims`。Plugin 安裝的是英文版 `SKILL.md`；想用繁中版，請改用下面複製資料夾的方式。
+
+### 其他 Agent，或只裝單一 Skill
+
 把需要的 Skill 資料夾複製到 Agent 的 skills 目錄：
 
 ```bash

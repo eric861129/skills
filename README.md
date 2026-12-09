@@ -16,6 +16,24 @@ Each skill also ships a Traditional Chinese version, `SKILL.zh-TW.md`, next to i
 
 ## Install
 
+### Claude Code plugin
+
+Install all skills as one plugin, `chiyu-skills`. In a Claude Code terminal session (v2.1.337 or later):
+
+```text
+/plugin install eric861129/skills
+```
+
+From a shell:
+
+```bash
+claude plugin install chiyu-skills --marketplace eric861129/skills
+```
+
+Plugin skills are namespaced, so invoke them as `/chiyu-skills:<skill>`, for example `/chiyu-skills:reply-with-gricean-maxims`. The plugin installs the English `SKILL.md` files.
+
+### Other agents, or a single skill
+
 Copy a skill folder into your agent's skills directory:
 
 ```bash
