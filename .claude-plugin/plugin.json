@@ -1,0 +1,9 @@
+{
+  "name": "chiyu-skills",
+  "version": "0.1.0",
+  "description": "Agent Skills for concise replies, document growth control, document consolidation, file organization, and finishing project work.",
+  "author": { "name": "ChiYu" },
+  "homepage": "https://github.com/eric861129/skills",
+  "repository": "https://github.com/eric861129/skills",
+  "license": "MIT"
+}

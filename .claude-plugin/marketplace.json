@@ -1,0 +1,14 @@
+{
+  "name": "chiyu-skills",
+  "owner": { "name": "ChiYu" },
+  "metadata": {
+    "description": "ChiYu's Agent Skills packaged as one Claude Code plugin."
+  },
+  "plugins": [
+    {
+      "name": "chiyu-skills",
+      "source": "./",
+      "description": "Agent Skills for concise replies, document growth control, document consolidation, file organization, and finishing project work."
+    }
+  ]
+}
